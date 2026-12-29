@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+@theme {
+  --color-cream: #eee9df; --color-sand: #e5dfd4; --color-ink: #24231f;
+  --color-muted: #655c50; --color-line: #a99e8c;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: Inter, system-ui, sans-serif;
+}
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-cream font-sans text-ink; }
+  h1, h2, h3 { @apply font-serif leading-[1.05]; }
+  em { display: block; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+}
+@utility label { @apply text-[10px] tracking-[0.18em] uppercase; }
+@utility link { @apply inline-block cursor-pointer border-b border-current pb-1 text-[13px]; }
+@utility button-light { @apply cursor-pointer bg-cream px-6 py-4 text-[13px] text-ink; }
+@utility h-section { @apply text-[42px] md:text-[56px]; }
+@utility photo { @apply bg-ink bg-cover bg-center; }
