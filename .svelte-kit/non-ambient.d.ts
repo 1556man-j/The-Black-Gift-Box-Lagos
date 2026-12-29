@@ -41,6 +41,6 @@ declare module "$app/types" {
 		};
 		Pathname(): "/" | "/api/enquiry" | `/${string}` & {};
 		ResolvedPathname(): `${"" | `/${string}`}${ReturnType<AppTypes['Pathname']>}`;
-		Asset(): "/android-chrome-192x192.png" | "/android-chrome-512x512.png" | "/apple-touch-icon.png" | "/favicon-16x16.png" | "/favicon-32x32.png" | "/favicon.ico" | "/images/arrival.jpg" | "/images/coast.jpg" | "/images/coast2.jpg" | "/images/dusk.mp4" | "/images/dust-poster.jpg" | "/images/garden.jpg" | "/images/lagos.jpg" | "/images/villa.jpg" | "/site.webmanifest" | string & {};
+		Asset(): "/android-chrome-192x192.png" | "/android-chrome-512x512.png" | "/apple-touch-icon.png" | "/favicon-16x16.png" | "/favicon-32x32.png" | "/favicon.ico" | "/images/arrival.jpg" | "/images/coast.jpg" | "/images/coast2.jpg" | "/images/dusk-poster.jpg" | "/images/dusk.mp4" | "/images/garden.jpg" | "/images/lagos.jpg" | "/images/villa.jpg" | "/site.webmanifest" | string & {};
 	}
 }
