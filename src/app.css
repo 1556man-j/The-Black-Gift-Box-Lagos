@@ -17,3 +17,29 @@
 @utility button-light { @apply cursor-pointer bg-cream px-6 py-4 text-[13px] text-ink; }
 @utility h-section { @apply text-[42px] md:text-[56px]; }
 @utility photo { @apply bg-ink bg-cover bg-center; }
+@utility wrap { @apply px-6 py-20 md:px-[7%] md:py-28; }
+
+html, dialog {
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+dialog::-webkit-scrollbar {
+  display: none;
+}
+
+/* area outside the website */
+html {
+  background: #24231f;
+}
+
+/* keeps the website centred and stops it stretching */
+body {
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+/* stops the hero getting very tall when zoomed out */
+#top {
+  min-height: min(100svh, 900px);
+}
