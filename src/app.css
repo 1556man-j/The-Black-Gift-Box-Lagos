@@ -31,6 +31,7 @@ dialog::-webkit-scrollbar {
 /* area outside the website */
 html {
   background: #24231f;
+  scroll-padding-top: 80px;
 }
 
 /* keeps the website centred and stops it stretching */
